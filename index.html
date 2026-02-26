@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Doctor Appointment Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Doctor Appointment</h2>
+
+    <form id="appointmentForm">
+
+        <label>Name</label>
+        <input type="text" id="name">
+
+        <label>Age</label>
+        <input type="number" id="age">
+
+        <label>Phone</label>
+        <input type="text" id="phone">
+
+        <label>Doctor Type</label>
+        <select id="doctorType">
+            <option value="">Select</option>
+            <option value="General">General</option>
+            <option value="Dentist">Dentist</option>
+            <option value="Cardiologist">Cardiologist</option>
+        </select>
+
+        <label>Doctor Name</label>
+        <select id="doctorName">
+            <option value="">Select Doctor</option>
+        </select>
+
+        <label>Appointment Date</label>
+        <input type="date" id="date">
+
+        <label>Time Slot</label>
+        <select id="time">
+            <option value="">Select Time</option>
+            <option>10:00 AM</option>
+            <option>12:00 PM</option>
+            <option>2:00 PM</option>
+            <option>4:00 PM</option>
+        </select>
+
+        <button type="submit">Book Appointment</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
